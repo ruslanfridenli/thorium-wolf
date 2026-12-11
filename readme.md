@@ -1,6 +1,6 @@
-# Flow Field — Thorium Wolf
+# flow field — thorium wolf
 
-A living flow-field painter: 2781 particles trace vector fields in real time. noise mode, seeded randomness and PNG export.
+a living flow-field painter: 2781 particles trace vector fields in real time. noise mode, seeded randomness and png export.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A living flow-field painter: 2781 particles trace vector fields in real time. no
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/thorium-wolf/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/thorium-wolf/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A living flow-field painter: 2781 particles trace vector fields in real time. no
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Real-time particle flow-field rendering on canvas
-- Multiple field modes: flow, vortex, spiral, noise
-- Seeded generation — every artwork is reproducible
-- Hand-tuned color palettes with trail fade
-- One-click PNG export
-- English/German interface
+- real-time particle flow-field rendering on canvas
+- multiple field modes: flow, vortex, spiral, noise
+- seeded generation — every artwork is reproducible
+- hand-tuned color palettes with trail fade
+- one-click png export
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/thorium-wolf.git
@@ -40,26 +40,26 @@ cd thorium-wolf
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Thorium Wolf — Strömungsfeld
+### thorium wolf — strömungsfeld
 
-Ein lebendiger Strömungsfeld-Maler: 2781 Partikel zeichnen Vektorfelder in Echtzeit. noise-Modus, reproduzierbarer Seed und PNG-Export.
+ein lebendiger strömungsfeld-maler: 2781 partikel zeichnen vektorfelder in echtzeit. noise-modus, reproduzierbarer seed und png-export.
 
-### Funktionen
+### funktionen
 
-- Echtzeit-Partikel-Rendering von Strömungsfeldern
-- Mehrere Feldmodi: Strömung, Wirbel, Spirale, Rauschen
-- Gesperrte Generierung — jedes Bild ist reproduzierbar
-- Handgestimmte Farbpaletten mit Nachleuchten
-- PNG-Export per Klick
-- Englische/deutsche Oberfläche
+- echtzeit-partikel-rendering von strömungsfeldern
+- mehrere feldmodi: strömung, wirbel, spirale, rauschen
+- gesperrte generierung — jedes bild ist reproduzierbar
+- handgestimmte farbpaletten mit nachleuchten
+- png-export per klick
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/thorium-wolf.git
@@ -67,18 +67,14 @@ cd thorium-wolf
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
